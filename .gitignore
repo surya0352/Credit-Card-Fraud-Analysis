@@ -1,0 +1,10 @@
+data/raw/*.csv
+data/clean/*.csv
+data/output/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pbix.bak
+models/*.joblib
+.env

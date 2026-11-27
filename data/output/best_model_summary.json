@@ -1,0 +1,13 @@
+{
+  "model": "Random Forest",
+  "PR_AUC": 0.8538,
+  "ROC_AUC": 0.9656,
+  "threshold": 0.3465,
+  "precision": 0.9367,
+  "recall": 0.7789,
+  "f1": 0.8506,
+  "TP": 74,
+  "FP": 5,
+  "FN": 21,
+  "TN": 56646
+}

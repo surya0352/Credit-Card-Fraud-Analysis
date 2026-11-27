@@ -1,0 +1,35 @@
+{
+  "quality": {
+    "rows": 284807,
+    "columns": 31,
+    "null_cells": 0,
+    "duplicate_rows": 1081,
+    "negative_amounts": 0,
+    "zero_amounts": 1825,
+    "min_time_sec": 0.0,
+    "max_time_sec": 172792.0
+  },
+  "duplicates_removed": 1081,
+  "clean_rows": 283726,
+  "clean_frauds": 473,
+  "final_fraud_rate_pct": 0.1667,
+  "median_amount_normal": 22.0,
+  "median_amount_fraud": 9.82,
+  "peak_fraud_hours": [
+    2,
+    4,
+    3
+  ],
+  "top_correlated_features": {
+    "V17": -0.3265,
+    "V14": -0.3025,
+    "V12": -0.2606,
+    "V10": -0.2169,
+    "V16": -0.1965,
+    "V3": -0.193,
+    "V7": -0.1873,
+    "V11": 0.1549,
+    "V4": 0.1334,
+    "V18": -0.1115
+  }
+}
