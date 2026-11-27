@@ -78,6 +78,19 @@ Key findings:
 2. **Peak fraud hours:** relative hours `2`, `4`, and `3` (median fraud amount `9.82` vs normal `22.0`).
 3. **Best model:** `Random Forest` (PR-AUC `0.8538`, F1 `0.8506`), catching `74` of `95` test frauds with only `5` false positives—cutting false alarms dramatically compared to rules while improving precision over `R4 Feature pattern` (`0.9367` vs `0.4278`).
 
+## Key Visuals
+| Hourly Fraud Pattern | Top Correlated Features |
+|---|---|
+| ![Hourly Pattern](docs/figures/hourly_pattern.png) | ![Top Feature Correlation](docs/figures/top_feature_correlation.png) |
+
+| Precision-Recall Curves (Test Split) | Best Model Confusion Matrix (Random Forest) |
+|---|---|
+| ![PR Curves](docs/figures/pr_curves.png) | ![Random Forest Confusion Matrix](docs/figures/best_model_confusion_matrix.png) |
+
+| Best Rule Confusion Matrix (`R4 Feature pattern`) | Top Model Features |
+|---|---|
+| ![Rules Confusion Matrix](docs/figures/rules_confusion_matrix.png) | ![Feature Importance](docs/figures/feature_importance.png) |
+
 ## Limitations
 - `Time` is an offset from the first transaction, so "hour" is relative, not a real clock hour.
 - The dataset has no card or customer ID, so velocity is measured across all transactions.
